@@ -1,0 +1,20 @@
+# Track only the source code and documentation distributed with this repository.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/R/
+!/R/config.R
+!/R/exposure_mechanism.R
+!/R/outcome_regression.R
+!/R/estimators.R
+!/R/estimating_equations.R
+!/R/network_covariance.R
+!/simulation/
+!/simulation/network_design.R
+!/simulation/data_generation.R
+!/simulation/example_simulation.R
+!/application/
+!/application/README.md
+!/application/prepare_nethealth.R

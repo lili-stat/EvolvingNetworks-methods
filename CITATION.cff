@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "EvolvingNetworks: Methods for longitudinal causal inference under interference on evolving networks"
+type: software
+authors:
+  - family-names: Li
+    given-names: Li
+license: MIT
